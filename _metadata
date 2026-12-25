@@ -1,0 +1,12 @@
+{
+  "name" : "TerraMartBuyback",
+  "friendlyName" : "TerraMart Buyback",
+  "author" : "OpenStarbound community",
+  "version" : "1.2.2",
+  "priority" : 0,
+  "requires" : [ "base" ],
+  "description" : "Adds a persistent, selective buyback list for Terramart shipments, with English and Russian UI text.",
+  "scripts" : {
+    "postLoad" : [ "/scripts/terramart_buyback/postload.lua" ]
+  }
+}
